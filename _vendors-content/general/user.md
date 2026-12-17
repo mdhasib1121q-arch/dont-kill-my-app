@@ -1,4 +1,4 @@
----
+---hasib
 manufacturer:
     - general
 ---
